@@ -2,7 +2,7 @@
 
 Devshi Mishra's private space for planning my career: where I am, where I want to go, what I'm learning and the guidance I've collected along the way.
 
-> 🔒 Private repo — only I can see it.
+
 
 ## Where I am now (December 2026)
 
@@ -19,11 +19,3 @@ Devshi Mishra's private space for planning my career: where I am, where I want t
 | [`learning/skills.md`](learning/skills.md) | Skills I have, and skills I'm building |
 | [`portfolio/`](portfolio/) | Case studies of my work |
 | [`resources.md`](resources.md) | Courses, people, links |
-
-## How I use this repo
-
-- Add a line to the learning log every time I learn or build something — even small things.
-- Review `goals.md` at the start of each month.
-- Big files (videos, design files) stay in Google Drive; I link to them here.
-
-_Started: 9 December 2026_
